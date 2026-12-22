@@ -1,21 +1,95 @@
-<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="referrer" content="no-referrer"><meta name="description" content="תחנת משחק אינטראקטיבית למרוץ למיליון של ניצנים"><title>תמונה בלי מילים | ניצנים</title><link rel="stylesheet" href="race-theme.css"></head><body><a href="#main" class="skip">דילוג לאתגר</a><main id="main"><div class="brand" aria-label="יום הנערה בניצנים"><svg class="brand-emblem" aria-hidden="true" focusable="false" viewBox="0 0 40 40" fill="none"><path d="M20 2.5c1.6 10.4 6 14.9 16.5 17.5C26 22.6 21.6 27.1 20 37.5 18.4 27.1 14 22.6 3.5 20 14 17.4 18.4 12.9 20 2.5Z" fill="currentColor"/><path d="M33.5 3v8M29.5 7h8M7 29v7m-3.5-3.5h7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><div class="brand-wordmark"><span class="brand-name">ניצנים</span><span class="brand-line">יום הנערה בניצנים</span></div></div><div class="top"><span class="tag">תחנה <bdi dir="ltr">02 / 07</bdi></span><a href="./">לכל התחנות</a></div><header><span class="mark" aria-hidden="true">⌘</span><div class="eyebrow">המרוץ למיליון · פנטומימה קבוצתית</div><h1>תמונה בלי מילים</h1><p>איך מעבירות רעיון בלי לומר אותו? בנו יחד תמונה שאפשר לנחש.</p></header>
-<section class="block">
-<h2>שתי תמונות, שני רמזים</h2>
-<ol>
-<li><strong>דקה 1 · תמונה ראשונה</strong><br>שלוש מציגות פותחות את כרטיס 1 ומכינות תמונה קפואה. שתי המנחשות מסתובבות בינתיים. הציגו בלי דיבור ובלי מגע; אפשר בישיבה.</li>
-<li><strong>דקה 2 · בודקות מה נקלט</strong><br>כל מנחשת מציעה פירוש ומצביעה על פרט שראתה. חשפו את הכרטיס ושנו פרט אחד בלבד. בחרו מה עזר יותר: כיוון המבט, מרחק או תנוחה.</li>
-<li><strong>דקה 3 · מחליפות תפקידים</strong><br>פתחו את כרטיס 2. שתי מנחשות מהסיבוב הראשון מצטרפות להצגה; אחת מהמציגות הקודמות מביימת. שלבו בכוונה את הכלי שבחרתן ושוב קבלו שני פירושים.</li>
-<li><strong>דקה 4 · לוקחות כלל</strong><br>סכמו בקול: איזה פרט הקל להבין בלי מילים, ואיך אפשר להשתמש בו כשמסבירות רעיון גם בשיעור?</li>
-</ol>
-<details class="hint"><summary>כרטיס 1 · למציגות בלבד</summary><p>מטרייה ענקית ברוח. נסו להראות מה גורם לעוד שתיים להגיב, בלי להעמיד פנים שכולן עושות בדיוק אותו דבר.</p></details>
-<details class="hint"><summary>כרטיס 2 · למציגות בלבד</summary><p>מעלית שעוצרת בקומה הלא נכונה. תנו לכל דמות תגובה אחרת, אבל השאירו רמז אחד משותף.</p></details>
-<details class="hint"><summary>אתגר המשך · אם קיבלתן עוד זמן</summary><p>בנו ארבע שניות לפני התמונה וארבע אחריה. בדקו אם התנועה הקטנה או דווקא התמונה הקפואה מסבירה יותר.</p></details>
-</section><section class="block"><h2>סיימתן?</h2><form class="team"><fieldset><legend>סמנו מה עשיתן כקבוצה</legend><label><input type="checkbox"> הצגנו שתי תמונות, החלפנו תפקידים ושינינו פרט אחד לפי משוב</label><label><input type="checkbox"> בחרנו כלל אחד שעוזר להסביר בלי מילים</label></fieldset><button class="btn" id="check" type="submit">סיום התחנה</button></form><div id="feedback" class="feedback" role="status" aria-live="polite"></div></section>
+<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="referrer" content="no-referrer"><meta name="description" content="תחנת משחק אינטראקטיבית למרוץ יום הנערה של ניצנים"><title>פריים קבוצתי | ניצנים</title><link rel="stylesheet" href="race-theme.css"><style>
+#photo{max-width:34rem;margin-inline:auto;background:radial-gradient(ellipse at 12% 0,#362452,#19162d 73%)}#photo [hidden]{display:none!important}#photo h2{text-align:start}.frame-picks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.34rem}.frame-picks .chip{border-radius:.65rem;padding:.25rem .12rem;line-height:1.2;font-size:clamp(.7rem,3.3vw,.95rem)}.frame-picks .chip span{display:block;color:#ffd778;font-size:1.2rem;line-height:1.22;margin-block-end:.2rem}.photo-prompt{margin:.7rem 0 .85rem;min-height:2.8rem;font-size:.92rem}.photo-stage{position:relative;isolation:isolate;display:grid;place-items:center;overflow:hidden;aspect-ratio:4/3;background:radial-gradient(ellipse,#452c66,#17132a);border:1px solid #a07ab2;border-radius:.8rem;margin-block:.75rem}.photo-stage:after{position:absolute;inset:.6rem;z-index:2;border:1px dashed #ffdda765;border-radius:.48rem;content:'';pointer-events:none}.photo-stage video,.photo-stage canvas{position:absolute;width:100%;height:100%;object-fit:contain;inset:0}.photo-stage [data-mirror=true]{transform:scaleX(-1)}.photo-card{width:100%;align-self:stretch;display:grid;place-items:center;grid-template-rows:1fr min-content;gap:.24rem;padding:.75rem 1rem;color:#f9ddf6;text-align:center;font-size:.85rem}.photo-card svg{display:block;width:min(70%,13.75rem);height:100%;min-height:0;max-height:8.75rem;filter:drop-shadow(0 0 15px #e591e655)}.photo-count{position:absolute;inset:0;display:grid;place-items:center;z-index:3;font-size:clamp(3.6rem,20vw,6.25rem);color:#fff4bd;background:#1e153e60;font-weight:900;text-shadow:0 .08em .15em #1b1330;pointer-events:none}.photo-actions{display:flex;gap:.58rem;flex-wrap:wrap}.photo-actions .btn{max-width:100%;padding-inline:.93rem}.photo-explain{font-size:.81rem;color:var(--muted);margin-top:.63rem}.photo-local{display:inline-block;border:1px solid #c19d6e;color:#ffe4a5;border-radius:999px;padding:.17rem .52rem;font-size:.73rem;font-weight:750;margin-bottom:.52rem}.photo-fallback{font-size:.83rem}.photo-fallback p{font-size:.86rem}.photo-fallback label{display:flex;align-items:center;min-height:44px;gap:.42rem;margin:.4rem 0;font-size:.86rem}.photo-fallback input{width:1.12rem;height:1.12rem;flex:none;accent-color:#ffc958}
+</style>
+</head><body><a href="#main" class="skip">דילוג לאתגר</a><main id="main"><div class="brand" aria-label="יום הנערה בניצנים"><svg class="brand-emblem" aria-hidden="true" focusable="false" viewBox="0 0 40 40" fill="none"><path d="M20 2.5c1.6 10.4 6 14.9 16.5 17.5C26 22.6 21.6 27.1 20 37.5 18.4 27.1 14 22.6 3.5 20 14 17.4 18.4 12.9 20 2.5Z" fill="currentColor"/><path d="M33.5 3v8M29.5 7h8M7 29v7m-3.5-3.5h7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><div class="brand-wordmark"><span class="brand-name">ניצנים</span><span class="brand-line">יום הנערה בניצנים</span></div></div><div class="top"><span class="tag">תחנה <bdi dir="ltr">02 / 07</bdi></span><a href="./">לכל התחנות</a></div><header><span class="mark" aria-hidden="true">⌘</span><div class="eyebrow">מרוץ יום הנערה · אתגר צילום</div><h1>פריים קבוצתי</h1><p>בנו יחד צורה שאפשר לזהות בפריים אחד. לכל אחת יש מקום בתמונה.</p></header>
+<section class="block" id="photo" aria-labelledby="photo-title">
+  <span class="photo-local">לא נשלח ולא נשמר</span>
+  <h2 id="photo-title">בחרו צורה ובנו אותה יחד</h2>
+  <div class="frame-picks" aria-label="בחרו תמונה קבוצתית"><button type="button" class="chip" data-pose="pyramid" aria-pressed="true"><span aria-hidden="true">△</span>פירמידה</button><button type="button" class="chip" data-pose="arrow" aria-pressed="false"><span aria-hidden="true">➜</span>חץ אנושי</button><button type="button" class="chip" data-pose="robot" aria-pressed="false"><span aria-hidden="true">▣</span>רובוט צוותי</button></div>
+  <p class="photo-prompt" id="photo-prompt" role="status">סדרו את הגוף והידיים בצורת משולש. אפשר לעמוד, לשבת או להנמיך את הידיים. לא מטפסות ולא מרימות אף אחת.</p>
+  <div class="photo-stage">
+    <div class="photo-card" id="photo-placeholder"><svg viewBox="0 0 244 127" fill="none" aria-hidden="true"><defs><pattern id="photo-dots" width="11" height="11" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r=".75" fill="#d597ee" opacity=".55"/></pattern></defs><rect x="6" y="4" width="232" height="118" rx="12" fill="url(#photo-dots)"/><path d="M61 31H40v19m143-19h21v19M61 99H40V80m143 19h21V80" stroke="#ffdc83" stroke-width="3" stroke-linecap="round"/><path d="M86 86V54h17l7-10h22l7 10h19v32H86Z" fill="#62457e" stroke="#f6bce9" stroke-width="2" stroke-linejoin="round"/><circle cx="122" cy="68" r="11" fill="#2e2147" stroke="#ffdc83" stroke-width="2"/><path d="M174 56v15m-7.5-7.5h15M69 68v10m-5-5h10" stroke="#e9a5dc" stroke-width="2" stroke-linecap="round"/></svg><span>פריים אחד, חמש משתתפות</span></div>
+    <video id="photo-video" autoplay muted playsinline aria-label="תצוגה מקדימה מהמצלמה" hidden></video>
+    <canvas id="photo-frame" role="img" aria-label="התמונה הקבוצתית מוצגת כאן בלבד" hidden></canvas>
+    <div id="photo-count" class="photo-count" aria-hidden="true" hidden></div>
+  </div>
+  <div class="photo-actions"><button type="button" class="btn" id="photo-open">הפעילו מצלמה</button><button type="button" class="btn" id="photo-take" hidden>צלמו בעוד 8 שניות</button><button type="button" class="btn secondary" id="photo-cancel" hidden>סגרו מצלמה</button><button type="button" class="btn" id="photo-pass" hidden>כולנו בפריים · סיימנו</button><button type="button" class="btn secondary" id="photo-retake" hidden>צלמו שוב</button></div>
+  <p class="photo-explain" id="photo-rules">אם כולן מסכימות להצטלם, השעינו את הטלפון במקום יציב. התחילו ספירה, הצטרפו לפריים וקפאו יחד. ודאו שרואים את כל החמש. התמונה מופיעה רק כאן ונמחקת באישור או ביציאה מהדף.</p>
+  <div id="photo-feedback" class="feedback" role="status"></div>
+  <details class="hint photo-fallback" id="photo-fallback"><summary>אין מצלמה או לא רוצות להצטלם?</summary><p>בנו את הצורה ובקשו מהמנחה לראות אותה בזמן אמת. במקרה הזה לא מצלמות.</p><label><input type="checkbox" id="photo-offline-check"> המנחה ראתה את הצורה ואישרה</label><button type="button" class="btn secondary" id="photo-offline">סיימנו בלי צילום</button></details>
+</section>
 </main><script>
-const out=document.querySelector('#feedback');
-function tell(msg,ok=false){out.dataset.kind=ok?'ok':'warn';out.textContent=ok?'עברו לתחנה הבאה באות המנחה.':msg;}
-function clear(){out.textContent='';out.removeAttribute('data-kind');}
-const form=document.querySelector('form');
-form.addEventListener('input',clear);
-form.addEventListener('submit',e=>{e.preventDefault();if([...form.querySelectorAll('input')].every(x=>x.checked))tell('',true);else tell('סמנו את שני השלבים אחרי שביצעתן אותם יחד.');});
+(() => {
+  const $=suffix=>document.getElementById('photo-'+suffix);
+  const video=$('video'), canvas=$('frame'), feedback=$('feedback');
+  const poses={
+    pyramid:'סדרו את הגוף והידיים בצורת משולש. אפשר לעמוד, לשבת או להנמיך את הידיים. לא מטפסות ולא מרימות אף אחת.',
+    arrow:'שתיים מסמנות בידיים ראש של חץ, ושלוש יוצרות את הקו שלו. כולן על הרצפה, בעמידה או בישיבה.',
+    robot:'אחת היא המסך, שתיים הן זרועות, ואחת בכל צד מסמנת חלק שנע. בחרו תנוחה שנוח לקפוא בה.'
+  };
+  document.querySelectorAll('[data-pose]').forEach(b=>b.addEventListener('click',()=>{
+    if(finished)return;
+    document.querySelectorAll('[data-pose]').forEach(n=>n.setAttribute('aria-pressed',String(n===b)));
+    $('prompt').textContent=poses[b.dataset.pose];
+  }));
+  let stream=null, timer=0, generation=0, finished=false, captured=false;
+  function message(text='',kind){feedback.textContent=text;if(kind)feedback.dataset.kind=kind;else feedback.removeAttribute('data-kind');}
+  function stopCamera(){
+    generation++;clearInterval(timer);timer=0;
+    if(stream)stream.getTracks().forEach(track=>track.stop());stream=null;video.srcObject=null;
+    video.hidden=$('take').hidden=$('cancel').hidden=$('count').hidden=true;$('take').disabled=false;
+  }
+  function discard(){captured=false;canvas.width=0;canvas.height=0;canvas.hidden=true;$('pass').hidden=$('retake').hidden=true;}
+  function standby(){stopCamera();discard();$('placeholder').hidden=false;$('open').hidden=finished;$('open').disabled=false;}
+  async function startCamera(){
+    if(finished||$('open').disabled)return;
+    if(!navigator.mediaDevices?.getUserMedia){standby();message('הדפדפן הזה לא מאפשר צילום כאן. אפשר להשלים מול המנחה.','warn');$('fallback').open=true;return;}
+    discard();message('אם מופיעה בקשה, בחרו אם לאפשר שימוש במצלמה.');$('open').disabled=true;
+    const attempt=++generation;
+    try{
+      const nextStream=await navigator.mediaDevices.getUserMedia({video:{facingMode:{ideal:'user'},width:{ideal:1280},height:{ideal:960}},audio:false});
+      if(attempt!==generation||finished){nextStream.getTracks().forEach(track=>track.stop());return;}
+      stream=nextStream;
+      video.dataset.mirror=String(stream.getVideoTracks()[0]?.getSettings().facingMode!=='environment');
+      video.srcObject=stream;video.hidden=false;$('placeholder').hidden=true;$('open').hidden=true;$('cancel').hidden=false;
+      await video.play();if(attempt!==generation||finished)return;
+      $('take').hidden=false;message('מקמו את הטלפון כך שכל החמש ייכנסו לתמונה.');
+    }catch{
+      if(attempt!==generation||finished)return;
+      standby();message('לא הצלחנו לפתוח את המצלמה. אפשר לנסות שוב או להשלים מול המנחה.','warn');$('fallback').open=true;
+    }
+  }
+  function takePhoto(){
+    if(!stream||!video.videoWidth||!video.videoHeight){standby();message('המצלמה לא זמינה כרגע. נסו שוב או גשו למנחה.','warn');$('fallback').open=true;return;}
+    const scale=Math.min(1,1280/Math.max(video.videoWidth,video.videoHeight));
+    canvas.width=Math.round(video.videoWidth*scale);canvas.height=Math.round(video.videoHeight*scale);
+    const ctx=canvas.getContext('2d');
+    if(!ctx){standby();message('לא ניתן להציג תמונה כאן. בקשו מהמנחה לראות את הצורה.','warn');$('fallback').open=true;return;}
+    if(video.dataset.mirror==='true'){ctx.translate(canvas.width,0);ctx.scale(-1,1);}
+    ctx.drawImage(video,0,0,canvas.width,canvas.height);
+    stopCamera();captured=true;canvas.hidden=false;$('pass').hidden=$('retake').hidden=false;
+    message('התמונה מוצגת רק בטלפון הזה. אם כולן בפריים, אשרו והדף ימחק אותה.');$('pass').focus({preventScroll:true});
+  }
+  function countdown(){
+    if(!stream||timer)return;
+    $('take').disabled=true;$('count').hidden=false;$('count').textContent='8';
+    message('יש לכן 8 שניות להצטרף לפריים.');const deadline=performance.now()+8000;
+    timer=setInterval(()=>{const left=Math.ceil((deadline-performance.now())/1000);if(left<=0){try{takePhoto();}catch{standby();message('הצילום לא הצליח. אפשר לנסות שוב.','warn');}}else $('count').textContent=String(left);},100);
+  }
+  function pass(){
+    finished=true;standby();$('fallback').hidden=true;
+    message('עברו לתחנה הבאה באות המנחה.','ok');
+  }
+  $('open').addEventListener('click',startCamera);
+  $('take').addEventListener('click',countdown);
+  $('cancel').addEventListener('click',()=>{standby();message('המצלמה נסגרה.');$('open').focus({preventScroll:true});});
+  $('retake').addEventListener('click',()=>{standby();startCamera();});
+  $('pass').addEventListener('click',()=>{if(captured)pass();});
+  $('offline').addEventListener('click',()=>{
+    if(finished)return;
+    if($('offline-check').checked)pass();else message('בקשו מהמנחה לראות את הצורה וסמנו את האישור.','warn');
+  });
+  addEventListener('pagehide',standby);
+  document.addEventListener('visibilitychange',()=>{if(document.hidden){const interrupted=stream||captured||$('open').disabled;standby();if(interrupted&&!finished)message('המצלמה נסגרה והתמונה נמחקה. אפשר להתחיל שוב.');}});
+})();
 </script></body></html>

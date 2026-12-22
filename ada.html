@@ -1,21 +1,104 @@
-<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="referrer" content="no-referrer"><meta name="description" content="תחנת משחק אינטראקטיבית למרוץ למיליון של ניצנים"><title>סיפור בחמש ידיים | ניצנים</title><link rel="stylesheet" href="race-theme.css"></head><body><a href="#main" class="skip">דילוג לאתגר</a><main id="main"><div class="brand" aria-label="יום הנערה בניצנים"><svg class="brand-emblem" aria-hidden="true" focusable="false" viewBox="0 0 40 40" fill="none"><path d="M20 2.5c1.6 10.4 6 14.9 16.5 17.5C26 22.6 21.6 27.1 20 37.5 18.4 27.1 14 22.6 3.5 20 14 17.4 18.4 12.9 20 2.5Z" fill="currentColor"/><path d="M33.5 3v8M29.5 7h8M7 29v7m-3.5-3.5h7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><div class="brand-wordmark"><span class="brand-name">ניצנים</span><span class="brand-line">יום הנערה בניצנים</span></div></div><div class="top"><span class="tag">תחנה <bdi dir="ltr">03 / 07</bdi></span><a href="./">לכל התחנות</a></div><header><span class="mark" aria-hidden="true">✦</span><div class="eyebrow">המרוץ למיליון · אלתור והקשבה</div><h1>סיפור בחמש ידיים</h1><p>כל אחת מוסיפה משפט. אף אחת לא יודעת איך הסיפור ייגמר.</p></header>
-<section class="block">
-<h2>סיפור שחוזר לפרט קטן</h2>
-<ol>
-<li><strong>דקה 1 · בונות התחלה</strong><br>פתחו את כרטיס הפתיחה. כל אחת מוסיפה משפט אחד שממשיך במפורש פרט ששמעה. אל תפתרו את הבעיה עדיין.</li>
-<li><strong>דקה 2 · מכניסות תפנית</strong><br>בחרו יחד פרט קטן שכמעט נעלם. פתחו את כרטיס התפנית. התחילו בחברה אחרת: כל אחת מוסיפה משפט, והפרט שבחרתן חייב לקבל תפקיד חדש.</li>
-<li><strong>דקה 3 · בוחרות סוף</strong><br>הציעו שני סופים קצרים. בדקו באיזה סוף אוהבות את ההפתעה, אבל עדיין מבינות מה גרם לה. בחרו אחד ובנו לו משפט סיום יחד.</li>
-<li><strong>דקה 4 · לוקחות כלל</strong><br>תנו כותרת וסיימו במשפט: כשאנחנו רוצות להמשיך רעיון של מישהי, מה אנחנו יכולות לעשות לפני שמוסיפות רעיון חדש?</li>
-</ol>
-<details class="hint"><summary>כרטיס פתיחה</summary><p>חמש חברות מקבלות מפתח בלי לדעת מה הוא פותח. התחילו מאיפה הן מוצאות אותו.</p></details>
-<details class="hint"><summary>כרטיס תפנית</summary><p>המפתח בכלל לא פותח מנעול. בכל פעם שנוגעים בו, הוא מחזיר צליל שהיה בסצנה קודמת. איך משתמשים בצליל כדי לפתור את הבעיה?</p></details>
-<details class="hint"><summary>אתגר המשך · אם קיבלתן עוד זמן</summary><p>ספרו את אותו סיפור בשלושה משפטים בלבד, ואז בדקו איזה פרט אסור למחוק כדי שהסוף עדיין יעבוד.</p></details>
-</section><section class="block"><h2>סיימתן?</h2><form class="team"><fieldset><legend>סמנו מה עשיתן כקבוצה</legend><label><input type="checkbox"> כולן הוסיפו רעיון, ושילבנו בתפנית פרט מההתחלה</label><label><input type="checkbox"> השווינו שני סופים ובחרנו כלל להמשך רעיון של מישהי אחרת</label></fieldset><button class="btn" id="check" type="submit">סיום התחנה</button></form><div id="feedback" class="feedback" role="status" aria-live="polite"></div></section>
+<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="referrer" content="no-referrer"><meta name="description" content="תחנת משחק אינטראקטיבית למרוץ יום הנערה של ניצנים"><title>הקול שלכן בקוד | ניצנים</title><link rel="stylesheet" href="race-theme.css"><style>
+#mentor{max-width:37rem;margin-inline:auto;background:radial-gradient(ellipse at 10% 0,#382554,#19162d 73%)}#mentor [hidden]{display:none!important}#mentor h2{text-align:start}.mentor-kicker{display:inline-flex;gap:.32rem;align-items:center;border:1px solid #bd965a;color:#ffe19b;border-radius:999px;padding:.15rem .55rem;font-size:.73rem;font-weight:750;margin-bottom:.52rem}.mentor-kicker:before{content:'✦';color:#ffcc5f}.mentor-picks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.34rem;margin:.55rem 0}.mentor-picks .chip{border-radius:.59rem;padding:.2rem .11rem;line-height:1.2;font-size:clamp(.72rem,3.3vw,.95rem)}.mentor-prompt{background:#2d2344;border-inline-start:3px solid #ffcb6b;padding:.65rem .72rem;border-radius:.52rem;font-size:.9rem;margin:.65rem 0 .82rem;min-height:4.9rem}.mentor-label{margin:.4rem 0 .27rem;font-size:.85rem}.mentor-text{display:block;min-height:4.85rem;width:100%;border-radius:.7rem;resize:vertical;border:1px solid #9a78a9;background:#111024;padding:.54rem .66rem;color:#fff4ff;font:inherit;font-size:1rem;line-height:1.42;text-align:start;direction:rtl}.mentor-text:focus-visible{outline:2px solid #ffce75;outline-offset:2px}.mentor-form{margin:0}.mentor-tones{display:flex;align-items:center;gap:.25rem .48rem;flex-wrap:wrap;margin:.65rem 0}.mentor-tones label{display:flex;align-items:center;gap:.28rem;font-size:.81rem;min-height:44px;padding:0 .25rem}.mentor-output{margin-top:.9rem;padding:.68rem;border:1px solid #b99767;border-radius:.65rem;background:#211a34}.mentor-output h3{margin:0 0 .2rem;font-size:1rem;color:#ffdc86}.mentor-output p{font-size:.84rem}.mentor-output .btn{margin-top:.5rem}.mentor-small{font-size:.78rem;color:var(--muted);margin:.5rem 0}.mentor-rules{font-size:.88rem;margin:0 0 .62rem}
+</style>
+</head><body><a href="#main" class="skip">דילוג לאתגר</a><main id="main"><div class="brand" aria-label="יום הנערה בניצנים"><svg class="brand-emblem" aria-hidden="true" focusable="false" viewBox="0 0 40 40" fill="none"><path d="M20 2.5c1.6 10.4 6 14.9 16.5 17.5C26 22.6 21.6 27.1 20 37.5 18.4 27.1 14 22.6 3.5 20 14 17.4 18.4 12.9 20 2.5Z" fill="currentColor"/><path d="M33.5 3v8M29.5 7h8M7 29v7m-3.5-3.5h7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><div class="brand-wordmark"><span class="brand-name">ניצנים</span><span class="brand-line">יום הנערה בניצנים</span></div></div><div class="top"><span class="tag">תחנה <bdi dir="ltr">03 / 07</bdi></span><a href="./">לכל התחנות</a></div><header><span class="mark" aria-hidden="true">✦</span><div class="eyebrow">מרוץ יום הנערה · מעבדת AI מקומית</div><h1>הקול שלכן בקוד</h1><p>שלושה מצבים מצוותי טכנולוגיה. איך אתן הייתן מגיבות?</p></header>
+<section class="block" id="mentor" aria-labelledby="mentor-title">
+  <span class="mentor-kicker">מודל טקסט מקומי · בלי שליחה</span>
+  <h2 id="mentor-title">איך תגיבו בצוות טכנולוגיה?</h2>
+  <p class="mentor-rules">בחרו מצב, כתבו מה תרצו לשנות וקבלו הצעה לניסוח. קראו אותה יחד: מה עובד ומה לא נשמע כמוכן? ערכו והקריאו את הנוסח שלכן בקול.</p>
+  <div class="mentor-picks" aria-label="בחרו מצב"><button type="button" class="chip" data-situation="voice" aria-pressed="true">לתת מקום לקול</button><button type="button" class="chip" data-situation="roles" aria-pressed="false">לחלק תפקידים</button><button type="button" class="chip" data-situation="confidence" aria-pressed="false">לנסות שוב</button></div>
+  <p class="mentor-prompt" id="mentor-situation" role="status">בישיבת צוות, חברה מציעה רעיון לאפליקציה. קוטעים אותה, ובדיוק אותו רעיון זוכה למחמאות כשמישהו אחר מציג אותו.</p>
+  <form class="mentor-form" id="mentor-form" autocomplete="off">
+    <label class="mentor-label" for="mentor-input">מה תרצו לשנות במצב הזה?</label><textarea class="mentor-text" id="mentor-input" placeholder="כתבו מה הייתן רוצות שיקרה, בלי שמות או פרטים אישיים." maxlength="220" spellcheck="false" autocorrect="off" autocomplete="off"></textarea>
+    <div class="mentor-tones" role="group" aria-label="בחרו טון לתגובה"><strong class="small">טון:</strong><label><input type="radio" name="tone" value="direct" checked> ישיר</label><label><input type="radio" name="tone" value="supportive"> תומך</label><label><input type="radio" name="tone" value="question"> שאלה</label></div>
+    <button class="btn" type="submit">קבלו הצעה</button>
+  </form>
+  <div class="mentor-output" id="mentor-output" hidden><h3>הצעת המודל. עכשיו תורכן לערוך</h3><p id="mentor-why" role="status"></p><label class="mentor-label" for="mentor-edit">הנוסח הסופי שלכן</label><textarea class="mentor-text" id="mentor-edit" maxlength="280" spellcheck="false" autocorrect="off" autocomplete="off" rows="3"></textarea><button class="btn" type="button" id="mentor-pass">ערכנו והקראנו · סיימנו</button></div>
+  <div class="feedback" id="mentor-feedback" role="status" aria-live="polite"></div>
+  <p class="mentor-small">מודל קטן מזהה נושא לפי דפוסי מילים שנלמדו מדוגמאות בעברית. הוא בוחר הצעה מוכנה לפי הנושא והטון שבחרתן. הוא יכול לפספס: האחריות על המילים שלכן נשארת אצלכן. הטקסט לא נשלח ולא נשמר באתר.</p>
+</section>
 </main><script>
-const out=document.querySelector('#feedback');
-function tell(msg,ok=false){out.dataset.kind=ok?'ok':'warn';out.textContent=ok?'עברו לתחנה הבאה באות המנחה.':msg;}
-function clear(){out.textContent='';out.removeAttribute('data-kind');}
-const form=document.querySelector('form');
-form.addEventListener('input',clear);
-form.addEventListener('submit',e=>{e.preventDefault();if([...form.querySelectorAll('input')].every(x=>x.checked))tell('',true);else tell('סמנו את שני השלבים אחרי שביצעתן אותם יחד.');});
+(() => {
+  const $=id=>document.getElementById('mentor-'+id);
+  const examples={
+    voice:[
+      'מפסיקים אותה באמצע המשפט ורוצים לתת לה להמשיך לדבר', 'קוטעים אותה לא שומעים את הקול שלה לתת לה לסיים',
+      'חשוב שיקשיבו לרעיון שלה וייתנו לה קרדיט', 'מישהו אחר קיבל קרדיט על רעיון שהיא הציעה',
+      'אני רוצה שיקשיבו לי כשאני מציעה רעיון', 'שישמעו כל אחת ולא יקטעו אותה בזמן הצגה',
+      'להחזיר לה את זכות הדיבור ולשמוע את הרעיון', 'להשמיע קול ולבקש מקום לדבר',
+      'השתיקו אותה בישיבה ואני רוצה שהיא תדבר', 'לקחו לה את הרעיון וצריך לתת לה הכרה',
+      'נקטעה באמצע כדאי להקשיב ולתת לה לסיים', 'מקבל קרדיט על הרעיון של מישהי אחרת',
+      'תור דיבור שווה כדי שלא יתעלמו מרעיונות של בנות', 'הפריעו לה לדבר כשהציגה הצעה לאפליקציה'
+    ],
+    roles:[
+      'לחלק תפקידים שווה כדי שכולן יתנסו בתכנות', 'אני רוצה לכתוב קוד ולא רק לעצב מצגת',
+      'להחליף תפקידים שכולן יפתחו את האפליקציה', 'קבעו שרק הבנים יתכנתו זאת אפליה',
+      'אפשר לחלק משימות לפי עניין ולא לפי מגדר', 'להיות מפתחת בתורנות: כל אחת מתכנתת ומציגה',
+      'סטריאוטיפ שבנות לא טובות במחשבים צריך שוויון', 'לכתוב פייתון בעצמי ולא רק לסכם',
+      'מי קובע מי מובילה ומי כותבת קוד', 'לתת הזדמנות שווה ולהחליף אחריות',
+      'תכנות לכולן במקום שרק בנים כותבים את הקוד', 'חלוקת תפקידים לפי רצון ולפי מה שרוצות ללמוד',
+      'אמרו שהיא תהיה אחראית על עיצוב במקום לכתוב קוד', 'שוויון הזדמנויות למתכנתות בצוות'
+    ],
+    confidence:[
+      'היא מפחדת להיכשל ורוצה לנסות שוב', 'באג אחד לא אומר שהקוד שלנו לא טוב',
+      'איבדה ביטחון אחרי טעות ורוצה עזרה', 'אני לא בטוחה בעצמי אחרי שהקוד לא עובד',
+      'היא נתקעה ומפחדת לבקש עזרה או לטעות שוב', 'לטעות זה חלק מלמידה בואו נבדוק ביחד',
+      'מבקשת משוב על מה שאפשר לתקן וללמוד מהכישלון', 'הצלחה לא תמיד מגיעה בניסיון הראשון',
+      'ניסיון קטן ותמיכה נותנים ביטחון', 'הקוד נשבר והיא חוששת להציג כישלון',
+      'לא הצלחנו בניסיון הראשון ננסה שוב עם תמיכה', 'להישאר סקרניות ולתקן טעות במקום לוותר',
+      'עידוד אחרי טעות כדי שלא תוותר על תכנות', 'להסתכל על התקלה ולבקש עזרה במקום להאשים'
+    ]
+  };
+  const scenes={
+    voice:{label:'מקום לקול וקרדיט',situation:'בישיבת צוות, חברה מציעה רעיון לאפליקציה. קוטעים אותה, ובדיוק אותו רעיון זוכה למחמאות כשמישהו אחר מציג אותו.',direct:'רגע, הרעיון הזה עלה קודם ממנה. בואו ניתן לה לסיים ואז נחליט יחד איך בודקות אותו.',supportive:'הרעיון שלך חשוב לצוות. בואי תסיימי להסביר אותו, ונחשוב איתך איך אפשר לבדוק אותו.',question:'אפשר לחזור לרעיון שהיא התחילה להציג ולשמוע אותו עד הסוף לפני שמחליטות?'},
+    roles:{label:'הזדמנות שווה וחלוקת תפקידים',situation:'בפרויקט פייתון אומרים לכן: ״אתן תכינו את המצגת, הבנים יכתבו את הקוד״. אבל גם אתן רוצות לתכנת.',direct:'גם אנחנו רוצות לכתוב קוד. בואו נחלק את התפקידים לפי מה שכל אחת ואחד רוצים ללמוד, ונחליף בסבב הבא.',supportive:'אני רוצה שנעזור אחת לשנייה לתכנת. אפשר להתחיל בזוגות ולהתחלף כך שלכולן תהיה הזדמנות לכתוב קוד.',question:'מה דעתכן שנעשה סבב תפקידים, כדי שכל אחת תוכל לכתוב קוד וגם לנסות משימה חדשה?'},
+    confidence:{label:'ביטחון ולמידה מטעויות',situation:'חברה כתבה קוד בהאקתון. הוא נכשל בבדיקה הראשונה, והיא אומרת: ״אני כנראה לא מתאימה לתכנות״.',direct:'הבדיקה הראתה שהקוד צריך שינוי, לא שאת לא מתאימה. נבחר תקלה אחת ונבדוק יחד מה קורה.',supportive:'קרה גם לי שבדיקה נפלה. אני יכולה לשבת איתך ולבדוק צעד אחד, ואת תחליטי מה תרצי לנסות אחר כך.',question:'מה כבר עובד בקוד, ואיזה דבר קטן נוכל לבדוק יחד בניסיון הבא?'}
+  };
+  const ignore=new Set('אני היא הוא על של את שלמה גם כדי כי כן לא מה אם מי כל הן הם כאן שלכן שלנו רוצה רוצות קצת היה היה לה להיות איך ש'.split(' '));
+  const stems=text=>[...(text.normalize('NFKD').replace(/[\p{M}]/gu,'').toLowerCase().match(/[א-ת]{2,}|[a-z]{2,}/g)||[])].filter(w=>!ignore.has(w)).map(w=>w.length>=5?w.slice(0,4):w);
+  // Multinomial naive Bayes, trained locally from labeled Hebrew examples on page load.
+  // Smoothing permits new combinations and a small margin prevents speculative matches.
+  const vocab=new Set();
+  const model=Object.entries(examples).map(([key,samples])=>{
+    const counts=new Map();let size=0;
+    for(const line of samples)for(const word of stems(line)){
+      vocab.add(word);counts.set(word,(counts.get(word)||0)+1);size++;
+    }
+    return {key,counts,size};
+  });
+  function classify(text){
+    const known=[...new Set(stems(text))].filter(word=>vocab.has(word));
+    if(!known.length)return null;
+    const ranks=model.map(({key,counts,size})=>({key,score:known.reduce((sum,word)=>sum+Math.log(((counts.get(word)||0)+.45)/(size+vocab.size*.45)),0)})).sort((a,b)=>b.score-a.score);
+    return ranks[0].score-ranks[1].score>=.53?ranks[0].key:null;
+  }
+  const lite=text=>text.normalize('NFKC').replace(/[\p{P}\p{S}\s]+/gu,'');
+  const input=$('input'), edit=$('edit'), form=$('form'), feedback=$('feedback');
+  let chosen='voice',draft='',done=false;
+  function tell(text='',kind){feedback.textContent=text;if(kind)feedback.dataset.kind=kind;else feedback.removeAttribute('data-kind');}
+  function clearDraft(){draft='';edit.value='';$('output').hidden=true;tell();}
+  document.querySelectorAll('[data-situation]').forEach(b=>b.addEventListener('click',()=>{
+    if(done||chosen===b.dataset.situation)return;
+    chosen=b.dataset.situation;document.querySelectorAll('[data-situation]').forEach(n=>n.setAttribute('aria-pressed',String(n===b)));
+    $('situation').textContent=scenes[chosen].situation;input.value='';clearDraft();
+  }));
+  form.addEventListener('input',()=>{if(done)return;if(!draft)tell();});
+  form.addEventListener('submit',e=>{
+    e.preventDefault();if(done)return;
+    const text=input.value.trim();
+    if((text.match(/\p{L}/gu)||[]).length<8){clearDraft();tell('כתבו משפט קצר על מה שתרצו לשנות, ואז בקשו הצעה.','warn');input.focus();return;}
+    const match=classify(text), scene=scenes[match||chosen], tone=new FormData(form).get('tone');
+    draft=scene[tone]||scene.direct;edit.value=draft;
+    $('why').textContent=match?`המודל זיהה: ${scene.label}. אם זו לא הכוונה, נסחו מחדש או תקנו בעצמכן.`:'המודל לא זיהה נושא ברור, אז ההצעה מבוססת על המצב שבחרתן.';
+    $('output').hidden=false;tell();edit.focus();
+  });
+  $('pass').addEventListener('click',()=>{
+    if(done||!draft)return;
+    if((edit.value.match(/\p{L}/gu)||[]).length<8||lite(edit.value)===lite(draft)){tell('שנו לפחות מילה אחת בניסוח כדי שיישמע כמוכן, ואז הקריאו אותו בקול.','warn');edit.focus();return;}
+    done=true;input.value=edit.value=draft='';$('output').hidden=true;form.hidden=true;
+    document.querySelectorAll('[data-situation]').forEach(b=>{b.disabled=true;});
+    tell('עברו לתחנה הבאה באות המנחה.','ok');
+  });
+  addEventListener('pagehide',()=>{input.value='';clearDraft();});
+})();
 </script></body></html>
